@@ -2,7 +2,7 @@
 
 # Allow all directories (but not their contents)
 !*/
-
+.DS_Store
 # Allow PDF files in any directory
 !**/*.pdf
 !**/*.tex
